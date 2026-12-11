@@ -1,0 +1,17 @@
+{
+  "fictional": true,
+  "submissions": [
+    {
+      "id": "demo-001",
+      "status": "submitted",
+      "staff_review_started": false,
+      "revision": 1
+    },
+    {
+      "id": "demo-002",
+      "status": "under_review",
+      "staff_review_started": true,
+      "revision": 1
+    }
+  ]
+}
